@@ -4365,6 +4365,71 @@
         "output_format": "woff"
     },
     {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "csv"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "html"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "ods"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "xls"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "numbers",
+        "output_format": "xlsx"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "doc"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "html"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "odt"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "rtf"
+    },
+    {
+        "converter_name": "IWorkConverter",
+        "input_format": "pages",
+        "output_format": "txt"
+    },
+    {
         "converter_name": "LibreOfficeConverter",
         "input_format": "key",
         "output_format": "html"
