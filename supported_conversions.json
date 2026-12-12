@@ -956,6 +956,171 @@
     },
     {
         "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "3gp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "aac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "ac3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "aiff"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "apng"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "asf"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "avi"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "f4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "flv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "gif"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "m4a"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "m4b"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "m4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mka"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mkv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mov"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mp2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mp4"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "oga"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "ogv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "opus"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "webm"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "webp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "wma"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3g2",
+        "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3gp",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
         "input_format": "3gp",
         "output_format": "aac"
     },
@@ -1007,6 +1172,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "3gp",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3gp",
         "output_format": "m4a"
     },
     {
@@ -1053,6 +1223,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "3gp",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "3gp",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1347,6 +1522,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "apng",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "apng",
         "output_format": "3gp"
     },
     {
@@ -1377,6 +1557,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "apng",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "apng",
         "output_format": "m4v"
     },
     {
@@ -1402,6 +1587,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "apng",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "apng",
         "output_format": "ogv"
     },
     {
@@ -1423,6 +1613,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "apng",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "asf",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1477,6 +1672,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "asf",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "asf",
         "output_format": "m4a"
     },
     {
@@ -1527,6 +1727,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "asf",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "asf",
         "output_format": "oga"
     },
     {
@@ -1568,6 +1773,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "asf",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "avi",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1622,6 +1832,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "avi",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "avi",
         "output_format": "m4a"
     },
     {
@@ -1672,6 +1887,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "avi",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "avi",
         "output_format": "oga"
     },
     {
@@ -1713,6 +1933,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "avi",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "f4v",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1767,6 +1992,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "f4v",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "f4v",
         "output_format": "m4a"
     },
     {
@@ -1813,6 +2043,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "f4v",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "f4v",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1918,6 +2153,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "flac",
         "output_format": "wma"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flc",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -1957,6 +2197,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "flc",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flc",
         "output_format": "m4v"
     },
     {
@@ -1982,6 +2227,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "flc",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flc",
         "output_format": "ogv"
     },
     {
@@ -2003,6 +2253,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "flc",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "fli",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2042,6 +2297,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "fli",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "fli",
         "output_format": "m4v"
     },
     {
@@ -2067,6 +2327,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "fli",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "fli",
         "output_format": "ogv"
     },
     {
@@ -2088,6 +2353,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "fli",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flv",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2142,6 +2412,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "flv",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flv",
         "output_format": "m4a"
     },
     {
@@ -2192,6 +2467,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "flv",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "flv",
         "output_format": "oga"
     },
     {
@@ -2233,6 +2513,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "flv",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "gif",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2267,6 +2552,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "gif",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "gif",
         "output_format": "m4v"
     },
     {
@@ -2292,6 +2582,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "gif",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "gif",
         "output_format": "ogv"
     },
     {
@@ -2312,6 +2607,166 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "gif",
+        "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "3gp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "aac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "ac3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "aiff"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "apng"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "asf"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "avi"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "f4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "flv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "gif"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "m4a"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "m4b"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "m4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mka"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mkv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mov"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mp2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mp4"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "oga"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "ogv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "opus"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "webm"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "webp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
+        "output_format": "wma"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m2ts",
         "output_format": "wmv"
     },
     {
@@ -2433,6 +2888,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "m4b",
         "output_format": "wma"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m4v",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2492,6 +2952,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "m4v",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m4v",
         "output_format": "m4a"
     },
     {
@@ -2533,6 +2998,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "m4v",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "m4v",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2642,6 +3112,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mkv",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mkv",
         "output_format": "3gp"
     },
     {
@@ -2693,6 +3168,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "mkv",
         "output_format": "gif"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mkv",
+        "output_format": "m2ts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2742,6 +3222,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mkv",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mkv",
         "output_format": "oga"
     },
     {
@@ -2783,6 +3268,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "mkv",
         "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mov",
+        "output_format": "3g2"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -2842,6 +3332,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mov",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mov",
         "output_format": "m4a"
     },
     {
@@ -2883,6 +3378,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "mov",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mov",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -3052,6 +3552,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mp4",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mp4",
         "output_format": "3gp"
     },
     {
@@ -3107,6 +3612,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mp4",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mp4",
         "output_format": "m4a"
     },
     {
@@ -3148,6 +3658,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "mp4",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mp4",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -3197,6 +3712,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mpeg",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mpeg",
         "output_format": "3gp"
     },
     {
@@ -3252,6 +3772,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "mpeg",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mpeg",
         "output_format": "m4a"
     },
     {
@@ -3293,6 +3818,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "mpeg",
         "output_format": "mp4"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mpeg",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -3341,6 +3871,166 @@
     },
     {
         "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "3gp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "aac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "ac3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "aiff"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "apng"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "asf"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "avi"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "f4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "flv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "gif"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "m4a"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "m4b"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "m4v"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mka"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mkv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mov"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mp2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mp4"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "oga"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "ogv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "opus"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "webm"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "webp"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "wma"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "mts",
+        "output_format": "wmv"
+    },
+    {
+        "converter_name": "FFmpegConverter",
         "input_format": "oga",
         "output_format": "aac"
     },
@@ -3402,6 +4092,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "ogv",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ogv",
         "output_format": "3gp"
     },
     {
@@ -3457,6 +4152,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "ogv",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ogv",
         "output_format": "m4a"
     },
     {
@@ -3503,6 +4203,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "ogv",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ogv",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -3672,6 +4377,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "ts",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ts",
         "output_format": "3gp"
     },
     {
@@ -3727,6 +4437,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "ts",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ts",
         "output_format": "m4a"
     },
     {
@@ -3773,6 +4488,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "ts",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "ts",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -3877,6 +4597,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "webm",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webm",
         "output_format": "3gp"
     },
     {
@@ -3932,6 +4657,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "webm",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webm",
         "output_format": "m4a"
     },
     {
@@ -3982,6 +4712,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "webm",
+        "output_format": "mts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webm",
         "output_format": "oga"
     },
     {
@@ -4022,6 +4757,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "webp",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webp",
         "output_format": "3gp"
     },
     {
@@ -4057,6 +4797,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "webp",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webp",
         "output_format": "m4v"
     },
     {
@@ -4078,6 +4823,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "webp",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "webp",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
@@ -4162,6 +4912,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "wmv",
+        "output_format": "3g2"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "wmv",
         "output_format": "3gp"
     },
     {
@@ -4217,6 +4972,11 @@
     {
         "converter_name": "FFmpegConverter",
         "input_format": "wmv",
+        "output_format": "m2ts"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "wmv",
         "output_format": "m4a"
     },
     {
@@ -4263,6 +5023,11 @@
         "converter_name": "FFmpegConverter",
         "input_format": "wmv",
         "output_format": "mpeg"
+    },
+    {
+        "converter_name": "FFmpegConverter",
+        "input_format": "wmv",
+        "output_format": "mts"
     },
     {
         "converter_name": "FFmpegConverter",
