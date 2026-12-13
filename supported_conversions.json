@@ -245,6 +245,356 @@
         "output_format": "tar.zst"
     },
     {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "glb"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "obj"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "ply"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "stl"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3ds",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3mf",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3mf",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3mf",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3mf",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "3mf",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "glb"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "obj"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "ply"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "stl"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "dae",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "glb"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "obj"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "ply"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "stl"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "fbx",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "glb",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "glb",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "glb",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "glb",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "glb",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "glb"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "obj"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "ply"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "stl"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "gltf",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "obj",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "obj",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "obj",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "obj",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "obj",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "off",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "off",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "off",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "off",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "off",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "ply",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "ply",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "ply",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "ply",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "ply",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "stl",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "stl",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "stl",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "stl",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "stl",
+        "output_format": "x"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "3ds"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "dae"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "fbx"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "glb"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "gltf"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "obj"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "ply"
+    },
+    {
+        "converter_name": "AssimpConverter",
+        "input_format": "x",
+        "output_format": "stl"
+    },
+    {
         "converter_name": "CBZConverter",
         "input_format": "cb7",
         "output_format": "cbz"
