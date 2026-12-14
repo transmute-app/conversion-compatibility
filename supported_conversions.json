@@ -15735,6 +15735,41 @@
         "output_format": "webp"
     },
     {
+        "converter_name": "TGSExportConverter",
+        "input_format": "gif",
+        "output_format": "tgs"
+    },
+    {
+        "converter_name": "TGSExportConverter",
+        "input_format": "png",
+        "output_format": "tgs"
+    },
+    {
+        "converter_name": "TGSExportConverter",
+        "input_format": "svg",
+        "output_format": "tgs"
+    },
+    {
+        "converter_name": "TGSExportConverter",
+        "input_format": "webp",
+        "output_format": "tgs"
+    },
+    {
+        "converter_name": "TelegramWebMConverter",
+        "input_format": "gif",
+        "output_format": "telegram-webm"
+    },
+    {
+        "converter_name": "TelegramWebMConverter",
+        "input_format": "png",
+        "output_format": "telegram-webm"
+    },
+    {
+        "converter_name": "TelegramWebMConverter",
+        "input_format": "webp",
+        "output_format": "telegram-webm"
+    },
+    {
         "converter_name": "TrimeshConverter",
         "input_format": "3mf",
         "output_format": "glb"
