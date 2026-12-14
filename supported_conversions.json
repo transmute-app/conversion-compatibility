@@ -650,6 +650,11 @@
         "output_format": "cbz"
     },
     {
+        "converter_name": "CBZConverter",
+        "input_format": "zip",
+        "output_format": "pdf"
+    },
+    {
         "converter_name": "CalibreConverter",
         "input_format": "azw3",
         "output_format": "epub"
