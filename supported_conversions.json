@@ -5685,6 +5685,46 @@
         "output_format": "txt"
     },
     {
+        "converter_name": "KindleDocumentConverter",
+        "input_format": "azw3",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "KindleDocumentConverter",
+        "input_format": "azw3",
+        "output_format": "txt"
+    },
+    {
+        "converter_name": "KindleDocumentConverter",
+        "input_format": "mobi",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "KindleDocumentConverter",
+        "input_format": "mobi",
+        "output_format": "txt"
+    },
+    {
+        "converter_name": "LegacyWordConverter",
+        "input_format": "doc",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "LegacyWordConverter",
+        "input_format": "doc",
+        "output_format": "odt"
+    },
+    {
+        "converter_name": "LegacyWordConverter",
+        "input_format": "doc",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "LegacyWordConverter",
+        "input_format": "doc",
+        "output_format": "txt"
+    },
+    {
         "converter_name": "LibreOfficeConverter",
         "input_format": "key",
         "output_format": "html"
