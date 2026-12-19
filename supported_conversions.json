@@ -655,6 +655,66 @@
         "output_format": "pdf"
     },
     {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cb7",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cb7",
+        "output_format": "epub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cb7",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cb7",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbr",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbr",
+        "output_format": "epub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbr",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbr",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbz",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbz",
+        "output_format": "epub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbz",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreComicConverter",
+        "input_format": "cbz",
+        "output_format": "mobi"
+    },
+    {
         "converter_name": "CalibreConverter",
         "input_format": "azw3",
         "output_format": "epub"
@@ -1173,6 +1233,81 @@
         "converter_name": "CalibreConverter",
         "input_format": "pdf/x",
         "output_format": "snb"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "docx",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "docx",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "docx",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "html",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "html",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "html",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "odt",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "odt",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "odt",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "rtf",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "rtf",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "rtf",
+        "output_format": "mobi"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "txt",
+        "output_format": "azw3"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "txt",
+        "output_format": "kepub"
+    },
+    {
+        "converter_name": "CalibreDocumentConverter",
+        "input_format": "txt",
+        "output_format": "mobi"
     },
     {
         "converter_name": "DrawioConverter",
