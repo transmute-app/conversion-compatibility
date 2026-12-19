@@ -7915,6 +7915,66 @@
         "output_format": "xml"
     },
     {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "epub"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "md"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "odt"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "rst"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "csv",
+        "output_format": "tex"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "docx"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "epub"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "md"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "odt"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "rst"
+    },
+    {
+        "converter_name": "PandocTableConverter",
+        "input_format": "tsv",
+        "output_format": "tex"
+    },
+    {
         "converter_name": "PillowConverter",
         "input_format": "apng",
         "output_format": "avif"
