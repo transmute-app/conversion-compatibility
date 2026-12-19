@@ -6185,6 +6185,46 @@
         "output_format": "pdf/a"
     },
     {
+        "converter_name": "OggAudioInputConverter",
+        "input_format": "ogg",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "OggAudioInputConverter",
+        "input_format": "ogg",
+        "output_format": "m4a"
+    },
+    {
+        "converter_name": "OggAudioInputConverter",
+        "input_format": "ogg",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "OggAudioInputConverter",
+        "input_format": "ogg",
+        "output_format": "opus"
+    },
+    {
+        "converter_name": "OggAudioInputConverter",
+        "input_format": "ogg",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "OggAudioOutputConverter",
+        "input_format": "flac",
+        "output_format": "ogg"
+    },
+    {
+        "converter_name": "OggAudioOutputConverter",
+        "input_format": "mp3",
+        "output_format": "ogg"
+    },
+    {
+        "converter_name": "OggAudioOutputConverter",
+        "input_format": "wav",
+        "output_format": "ogg"
+    },
+    {
         "converter_name": "PDF2DOCXConverter",
         "input_format": "pdf",
         "output_format": "docx"
