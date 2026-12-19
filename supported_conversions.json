@@ -15690,6 +15690,36 @@
         "output_format": "sub"
     },
     {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "bmp",
+        "output_format": "svg"
+    },
+    {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "gif",
+        "output_format": "svg"
+    },
+    {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "jpeg",
+        "output_format": "svg"
+    },
+    {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "png",
+        "output_format": "svg"
+    },
+    {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "tiff",
+        "output_format": "svg"
+    },
+    {
+        "converter_name": "RasterToSVGConverter",
+        "input_format": "webp",
+        "output_format": "svg"
+    },
+    {
         "converter_name": "RenameConverter",
         "input_format": "7z",
         "output_format": "cb7"
