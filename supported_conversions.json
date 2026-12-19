@@ -15750,6 +15750,31 @@
         "output_format": "cbz"
     },
     {
+        "converter_name": "SpreadsheetPDFConverter",
+        "input_format": "csv",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "SpreadsheetPDFConverter",
+        "input_format": "ods",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "SpreadsheetPDFConverter",
+        "input_format": "tsv",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "SpreadsheetPDFConverter",
+        "input_format": "xls",
+        "output_format": "pdf"
+    },
+    {
+        "converter_name": "SpreadsheetPDFConverter",
+        "input_format": "xlsx",
+        "output_format": "pdf"
+    },
+    {
         "converter_name": "TGSConverter",
         "input_format": "tgs",
         "output_format": "apng"
