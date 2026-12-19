@@ -1387,6 +1387,11 @@
     {
         "converter_name": "EmailConverter",
         "input_format": "msg",
+        "output_format": "eml"
+    },
+    {
+        "converter_name": "EmailConverter",
+        "input_format": "msg",
         "output_format": "epub"
     },
     {
