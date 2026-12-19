@@ -1,5 +1,140 @@
 [
     {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "amr",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "amr",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "amr",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "ape",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "ape",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "ape",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "au",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "au",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "au",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "caf",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "caf",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "caf",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dsf",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dsf",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dsf",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dts",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dts",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "dts",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "eac3",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "eac3",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "eac3",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "tta",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "tta",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "tta",
+        "output_format": "wav"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "wv",
+        "output_format": "flac"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "wv",
+        "output_format": "mp3"
+    },
+    {
+        "converter_name": "AdditionalAudioInputConverter",
+        "input_format": "wv",
+        "output_format": "wav"
+    },
+    {
         "converter_name": "ArchiveConverter",
         "input_format": "7z",
         "output_format": "tar"
